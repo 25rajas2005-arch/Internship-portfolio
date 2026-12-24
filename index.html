@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal portfolio showcasing skills, projects and contact information.">
+    <meta name="author" content="Portfolio Owner">
+
+    <title>My Personal Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header id="top">
+        <h1>My Portfolio</h1>
+        <p>Welcome to my personal website!</p>
+    </header>
+
+    <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+
+        <button id="themeToggle" type="button" aria-pressed="false">
+            🌙 Dark Mode
+        </button>
+    </nav>
+
+    <main>
+        <section id="about">
+            <h2>About Me</h2>
+
+            <img
+                src="profilepic.jpeg"
+                alt="Profile photograph"
+                class="profile-image"
+                width="180"
+                height="180"
+            >
+
+            <p>
+                Hello! I am a student interested in web development
+                and technology. I enjoy learning new skills and
+                building creative projects.
+            </p>
+        </section>
+
+        <section id="skills">
+            <h2>My Skills</h2>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>Python</li>
+                <li>Java</li>
+            </ul>
+        </section>
+
+        <section id="projects">
+            <h2>My Projects</h2>
+
+            <article class="project-card">
+                <h3>Project 1: Portfolio Website</h3>
+                <p>A personal website created using HTML and CSS.</p>
+                <img
+                    src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600"
+                    alt="Laptop displaying a web development workspace"
+                    loading="lazy"
+                    width="600"
+                    height="400"
+                >
+            </article>
+
+            <article class="project-card">
+                <h3>Project 2: Calculator</h3>
+                <p>A simple calculator project for basic arithmetic operations.</p>
+                <img
+                    src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=600"
+                    alt="Computer screen displaying programming code"
+                    loading="lazy"
+                    width="600"
+                    height="400"
+                >
+            </article>
+
+            <article class="project-card">
+                <h3>Project 3: Student Management</h3>
+                <p>A basic project for organizing student information.</p>
+                <img
+                    src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=600"
+                    alt="Team collaborating on a technology project"
+                    loading="lazy"
+                    width="600"
+                    height="400"
+                >
+            </article>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+
+            <form id="contactForm" novalidate>
+                <label for="name">Name:</label>
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Enter your name"
+                    autocomplete="name"
+                    required
+                >
+
+                <label for="email">Email:</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Enter your email"
+                    autocomplete="email"
+                    required
+                >
+
+                <p id="emailError" class="error-message" aria-live="polite"></p>
+
+                <label for="message">Message:</label>
+                <textarea
+                    id="message"
+                    name="message"
+                    rows="5"
+                    placeholder="Write your message"
+                    required
+                ></textarea>
+
+                <button type="submit">Send Message</button>
+                <p id="formSuccess" class="success-message" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 My Portfolio. All rights reserved.</p>
+    </footer>
+
+    <button
+        id="backToTop"
+        type="button"
+        title="Go to top"
+        aria-label="Back to top"
+    >
+        ↑
+    </button>
+</body>
+</html>
