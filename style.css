@@ -1,0 +1,410 @@
+/* GENERAL STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: #f4f7fc;
+    color: #263248;
+    line-height: 1.7;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+button,
+input,
+textarea {
+    font: inherit;
+}
+
+/* HEADER */
+
+header {
+    background: linear-gradient(135deg, #163b70, #2878c7);
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #e4efff;
+}
+
+/* NAVIGATION */
+
+nav {
+    background-color: #ffffff;
+    padding: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+nav a {
+    color: #163b70;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+nav a:hover,
+nav a:focus-visible {
+    color: #e07835;
+}
+
+/* BUTTONS */
+
+#themeToggle,
+#contact button {
+    background-color: #2878c7;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 7px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+#themeToggle:hover,
+#contact button:hover {
+    background-color: #163b70;
+    transform: translateY(-2px);
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid #e07835;
+    outline-offset: 3px;
+}
+
+/* MAIN CONTENT */
+
+main {
+    max-width: 1100px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+/* SECTIONS */
+
+section {
+    background-color: white;
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+section h2 {
+    color: #163b70;
+    font-size: 1.7rem;
+    margin-bottom: 20px;
+    border-bottom: 3px solid #e9a35b;
+    padding-bottom: 8px;
+}
+
+/* ABOUT SECTION */
+
+#about {
+    text-align: center;
+}
+
+.profile-image {
+    display: block;
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin: 12px auto 20px;
+    border: 4px solid #dceaff;
+}
+
+#about p {
+    max-width: 700px;
+    margin: auto;
+}
+
+/* SKILLS SECTION */
+
+#skills ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    list-style: none;
+}
+
+#skills li {
+    background-color: #e8f1ff;
+    color: #163b70;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-weight: 500;
+}
+
+/* PROJECTS SECTION */
+
+#projects {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+#projects h2 {
+    grid-column: 1 / -1;
+}
+
+.project-card {
+    background-color: #f8faff;
+    border: 1px solid #e2eaf5;
+    border-radius: 10px;
+    padding: 18px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(22, 59, 112, 0.15);
+}
+
+.project-card h3 {
+    color: #2878c7;
+    margin-bottom: 10px;
+    font-size: 1.05rem;
+}
+
+.project-card img {
+    display: block;
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+/* CONTACT SECTION */
+
+#contact form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#contact label {
+    font-weight: 500;
+    margin-top: 8px;
+}
+
+#contact input,
+#contact textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    background-color: white;
+    color: #263248;
+}
+
+#contact input:focus,
+#contact textarea:focus {
+    outline: none;
+    border-color: #2878c7;
+    box-shadow: 0 0 0 3px rgba(40, 120, 199, 0.12);
+}
+
+#contact textarea {
+    resize: vertical;
+}
+
+#contact button {
+    margin-top: 10px;
+}
+
+/* FORM MESSAGES */
+
+.error-message {
+    color: #dc2626;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.success-message {
+    color: #15803d;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+/* BACK TO TOP BUTTON */
+
+#backToTop {
+    display: none;
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 48px;
+    height: 48px;
+    background-color: #2878c7;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    font-size: 25px;
+    cursor: pointer;
+    z-index: 1000;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+}
+
+#backToTop:hover {
+    background-color: #163b70;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #163b70;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+/* DARK MODE */
+
+body.dark-mode {
+    background-color: #121820;
+    color: #e5eaf2;
+}
+
+body.dark-mode nav {
+    background-color: #202b3a;
+}
+
+body.dark-mode nav a {
+    color: #ffffff;
+}
+
+body.dark-mode section {
+    background-color: #202b3a;
+    color: #e5eaf2;
+}
+
+body.dark-mode section h2 {
+    color: #8dbdff;
+}
+
+body.dark-mode .project-card {
+    background-color: #293648;
+    border-color: #3a4a60;
+}
+
+body.dark-mode .project-card h3 {
+    color: #8dbdff;
+}
+
+body.dark-mode #skills li {
+    background-color: #344762;
+    color: #ffffff;
+}
+
+body.dark-mode #contact input,
+body.dark-mode #contact textarea {
+    background-color: #293648;
+    color: #ffffff;
+    border-color: #52647c;
+}
+
+body.dark-mode #contact input::placeholder,
+body.dark-mode #contact textarea::placeholder {
+    color: #bdc8d8;
+}
+
+body.dark-mode #themeToggle {
+    background-color: #e9a35b;
+    color: #121820;
+}
+
+/* TABLET RESPONSIVENESS */
+
+@media (max-width: 900px) {
+    #projects {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+    header {
+        padding: 30px 15px;
+    }
+
+    header h1 {
+        font-size: 1.8rem;
+    }
+
+    nav {
+        gap: 13px;
+        padding: 14px 10px;
+    }
+
+    main {
+        margin: 20px auto;
+        padding: 0 12px;
+    }
+
+    section {
+        padding: 20px;
+        margin-bottom: 20px;
+    }
+
+    section h2 {
+        font-size: 1.4rem;
+    }
+
+    #projects {
+        grid-template-columns: 1fr;
+    }
+
+    #skills ul {
+        gap: 8px;
+    }
+
+    #skills li {
+        padding: 8px 15px;
+    }
+
+    #backToTop {
+        bottom: 18px;
+        right: 18px;
+    }
+}
+
+/* REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+}
